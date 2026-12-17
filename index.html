@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CMS Login</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="login-body">
+<form id="loginForm" class="login-box">
+<h2>College Management System</h2>
+<input id="username" placeholder="Username" required>
+<input id="password" type="password" placeholder="Password" required>
+<button type="submit">Login</button>
+<p id="error" class="error"></p>
+<small>Demo: admin/admin123 &nbsp; teacher/teacher123 &nbsp; student/student123</small>
+</form>
+<script src="js/auth.js"></script>
+<script>
+document.getElementById('loginForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ if(!login(username.value.trim(),password.value)) error.textContent='Invalid username or password';
+});
+</script></body></html>
